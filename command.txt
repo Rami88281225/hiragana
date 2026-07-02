@@ -4,6 +4,3 @@ git init
 git add . 
 # every time you commit
 git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Rami88281225/hiragana.git
-git push -u origin main
